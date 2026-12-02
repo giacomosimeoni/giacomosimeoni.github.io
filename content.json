@@ -1,0 +1,476 @@
+{
+ "site": {
+  "name": "Giacomo Simeoni",
+  "role": "Game Designer",
+  "bio": "I design gameplay systems, intuitive mechanics and cohesive experiences. I work across disciplines to make games more playable, expressive and fun.",
+  "location": "Based in Rome, Italy. Open to transfer.",
+  "photo": {
+   "src": "images/site-01.webp",
+   "vid": false
+  },
+  "aboutTitle": "About me",
+  "about": "​Right now, I'm Lead Quality Assurance in Flat28, for the game Glasshouse. \nI’m a passionate Game Designer with two years of education in academic projects through Digital Bros Game Academy.\n\nMy curiosity for games started early. I often played video games and board games with my family, and over time, this casual interest grew into a deep desire to explore what games can express and how they can make people feel.\n\nThe turning point for me was playing ICO by Fumito Ueda.\nThat experience profoundly changed how I perceive games, showing me how powerful, emotional and immersive they could be.\n\nFrom that moment on, I knew I wanted to become a Game Designer, someone who crafts meaningful and memorable experiences.\n\nTo achieve that, before joining Digital Bros Game Academy, I graduated with top honors (110 cum laude) from Link Campus University in Technologies and Digital Communication, a program entirely focused on videogames from a 360-degree perspective. My thesis, Environmental Storytelling in Videogames, was accompanied by my first-ever project, made with Unity.\n\nOutside of games, I have a wide range of interests, including music, astronomy, comics, movies, philosophy, art, European football, and tennis.\nThese passions often influence my creative thinking and design sensibility.\n\nRight now, I’m focused on designing cohesive gameplay systems and expanding my technical knowledge.",
+  "footTitle": "Let's make something playable.",
+  "footText": "For more about my experience, reach out and let's schedule a call.",
+  "links": [
+   {
+    "label": "Resume",
+    "url": "https://a92f54fe-be16-4f35-91e7-cf61d1098328.filesusr.com/ugd/50313f_f9b954237a8543c88c9acc7cca375f2d.pdf"
+   },
+   {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/giacomo-simeoni-bbaa93270"
+   }
+  ]
+ },
+ "projects": [
+  {
+   "id": "glasshouse",
+   "title": "Glasshouse",
+   "tagline": "A turn-based C-RPG inspired by Disco Elysium. Investigate a murder inside a feudal-punk condominium on the eve of a world war.",
+   "chips": "Lead QA · Unity · Narrative RPG",
+   "cover": {
+    "src": "images/glasshouse-01.webp",
+    "vid": false
+   },
+   "meta": [
+    {
+     "k": "Role",
+     "v": "Lead Quality Assurance"
+    },
+    {
+     "k": "Company",
+     "v": "Flat28"
+    },
+    {
+     "k": "Genre",
+     "v": "C-RPG"
+    },
+    {
+     "k": "Engine",
+     "v": "Unity"
+    },
+    {
+     "k": "Platform",
+     "v": "PC"
+    }
+   ],
+   "links": [
+    {
+     "label": "Steam Page",
+     "url": "https://store.steampowered.com/app/2244700/Glasshouse/"
+    },
+    {
+     "label": "Demo Trailer (IGN)",
+     "url": "https://www.youtube.com/watch?v=hUBooOB7SkU"
+    },
+    {
+     "label": "Kickstarter",
+     "url": "https://www.kickstarter.com/projects/flat28/glasshouse-a-lockdown-crpg"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "text",
+     "h": "The project",
+     "body": "Glasshouse is a story-driven, turn-based C-RPG built by an indie team. Its branching dialogue and key-item systems create a huge number of possible game states, which makes quality assurance a design problem as much as a testing one.\n\nGlasshouse is a classic RPG inspired by Disco Elysium, featuring turn-based combat. The game is set in a condominium in a feudal-punk world, where the player must investigate a murder and live alongside the protagonist’s flatmates and their political ideologies on the eve of a world war."
+    },
+    {
+     "t": "video",
+     "url": "https://www.youtube.com/watch?v=hUBooOB7SkU",
+     "cap": "Official demo announcement trailer from IGN.",
+     "src": "images/glasshouse-02.webp",
+     "vid": false
+    },
+    {
+     "t": "text",
+     "h": "What I did",
+     "body": "- Bug hunting and bug investigation so to clear communicate how to reproduce unwanted behaviours.\n- Designed a QA tool to speed up the process. Since the game offers many dialogue options and approaches to quests, I proposed a tool that allows testers to \"jump\" in different parts of the game, considering the choice they've made during dialogues, so to make QA testing easier and faster.\n- Analyzed other game references and monitored the overall quality in the game, especially in UI, combat and UX.\n- Raised critical points in gameplay and user experience."
+    },
+    {
+     "t": "text",
+     "h": "Documentation & Bug Communication",
+     "body": "- To report bugs the team opted to use Discord's threads (see pictures below).\nHere I indicate how relevant the bug is (minor, major, game breaking, etc.), and tag the responsible of that feature.​\nIn such indie environment this procedure is quite effective, because the communication between QA testers and game programmers is immediate and bugs are fixed quickly, depending on the gravity of the bug. \nThis system is useful because, when a bug we thought it was fixed but suddenly shows up again in next builds, we can find the previous Discord thread and see the history of that bug; why it wasn't showing again, how game programmers handled it and why we thought it was fixed and so on.  \n\nRelated to this, I use to give a proper title of the bug, so that game programmers already understand what I found, and send an image, or video if necessary, and write down the steps to reproduce it (see pictures below).\n\n- In addition, I set a Google Sheet to indicate what is not at the desired quality the team is aiming.\nHere I critique the game and report my thoughts on multiple aspects of Glasshouse, that game designers will take in consideration. As in picture below, I put the priority of the feature I ask, in according with the game producer, and how I think players would desire that feature/rework, as well as the build version I'm testing and the date."
+    },
+    {
+     "t": "gallery",
+     "items": [
+      {
+       "src": "images/glasshouse-03.webp",
+       "cap": "In this Sheet, I'm reporting what needs extra work by setting the priority, description, involved development area, and build version. ",
+       "vid": false
+      },
+      {
+       "src": "images/glasshouse-04.webp",
+       "cap": "Here I describe step by step how to reproduce a bug I found. Fortunately, Threads lets everyone jump in, add more details, and help reproduce the bug. ",
+       "vid": false
+      },
+      {
+       "src": "images/glasshouse-05.webp",
+       "cap": "Threads allows you to keep track of bugs and communicate quickly, as well as filter closed discussions to identify those that still require a fix.",
+       "vid": false
+      },
+      {
+       "src": "images/glasshouse-06.webp",
+       "cap": "I’m reporting a bug I found in a QTE. I checked whether the failure condition was working, but it turns out it wasn’t. The screenshot helped the game programmer realise just how badly the QTE was malfunctioning.",
+       "vid": false
+      }
+     ]
+    },
+    {
+     "t": "text",
+     "h": "What I learned",
+     "body": "Usually I take care of game design, but in this occasion I had to change my point of view as a developer and see the game from a completely different angle. Although my background helped a lot.\n\nDuring bug hunting, I usually think about what the problem is and where it can be, and my previous experiences helped me to do proper problem setting and to have a greater understanding of what is going on underneath in the game build. \n\nGlasshouse taught me the importance of not taking everything for granted, and to think out of the box while looking for bugs.\n\nWithout going for overcomplicated examples, the most important lesson for me was to work counterintuitively: messing around with UI's screens, buttons and animations, combat and other gameplay situations (and think \"Did game designers foresee this scenario?\"), but above all, what is the player not allowed to do in that given moment or if it would like the pace of the game and the game feel in general. \n\n\"What if the QTE works also in areas that should not?\"\n\n\"What if an unavailable dialogue option isn't actually unavailable?\"\n\n\"Will the player understand this information?\"\n\nThese and many other \"simple\" questions are going round and round in my head while I test the game, and I'm thankful of this new approach Glasshouse gave to me."
+    },
+    {
+     "t": "gallery",
+     "items": [
+      {
+       "src": "images/glasshouse-07.webp",
+       "cap": "Generally speaking, during development it feels as though the game exists only for the team, whereas on occasions like these it also exists for the whole world, and that’s truly rewarding, given all the hard work the team have put into the project. What’s more, it’s been fantastic to see so many people playing with such enthusiasm.",
+       "vid": false
+      },
+      {
+       "src": "images/glasshouse-08.webp",
+       "cap": "Going there was an unforgettable experience. As we work remotely, it was also a chance for us to meet in person.",
+       "vid": false
+      },
+      {
+       "src": "images/glasshouse-09.webp",
+       "cap": "",
+       "vid": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kratelum",
+   "title": "Kratelum",
+   "tagline": "A fast-paced PvE metal shooter arena. Survive waves of enemies with activatable traps, power-ups and timed weapons to chase the high score.",
+   "chips": "Gameplay Designer · Producer · Unreal Engine 5",
+   "cover": {
+    "src": "images/kratelum-01.webp",
+    "vid": false
+   },
+   "meta": [
+    {
+     "k": "Role",
+     "v": "Gameplay Designer, Producer (tech side)"
+    },
+    {
+     "k": "Team",
+     "v": "22 developers"
+    },
+    {
+     "k": "Duration",
+     "v": "3 + 3 months"
+    },
+    {
+     "k": "Goal",
+     "v": "Vertical slice "
+    },
+    {
+     "k": "Engine",
+     "v": "Unreal Engine 5.4"
+    },
+    {
+     "k": "Platform",
+     "v": "PC"
+    }
+   ],
+   "links": [
+    {
+     "label": "Play on itch.io",
+     "url": "https://digital-bros-game-academy.itch.io/kratelum"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "text",
+     "h": "The project",
+     "body": "Inspired by Kill Knight and Call of Duty: Dead Ops Arcade, Kratelum features three levels that each introduce new traps and enemies, a Special Mode Arena, a boss fight and a 3D diegetic main menu.\n\nIt started as an isometric strategic TPS set in World War I. When it became clear that vision couldn't reach the target quality in time, the team pivoted to a metal shooter arena. Developed at Digital Bros Game Academy."
+    },
+    {
+     "t": "video",
+     "url": "https://www.youtube.com/watch?v=cGxphiCjMmY&t=1s",
+     "cap": "",
+     "src": "images/kratelum-02.webp",
+     "vid": false
+    },
+    {
+     "t": "text",
+     "h": "Preamble",
+     "body": "​Originally designed as an Isometric strategic TPS with a high player agency, settled in WW1, the project underwent a major pivotal change in its design pillars. We realized that achieving our original vision with the quality we aimed for wasn't doable in the remaining time. \n\nThe team successfully moved to a new design concept, a Metal Shooter Arena. Despite the short amount of time, we proudly delivered the game after 6 months, with the final 3 months were dedicated to making Kratelum.\nThe project was developed at Digital Bros Game Academy, team size and members were assigned by the academy."
+    },
+    {
+     "t": "list",
+     "h": "Gameplay design",
+     "items": [
+      "​Co-structured Game Design Documents, provided documentation guidelines, and collaborated on defining game logic.",
+      "Designed all power-ups and some activatable traps.​",
+      "Co-designed enemy behaviours.",
+      "Defined Player Mechanics.",
+      "Designed all Special Mode Arena's game mechanics, featuring traps that unlock through enemy kills and randomize over time."
+     ]
+    },
+    {
+     "t": "list",
+     "h": "Engine & tech",
+     "items": [
+      "Implemented gameplay features, via Blueprints, such as:",
+      "All power ups and Ultimate (special attack).",
+      "Some of the activatable traps.",
+      "All the above mentioned Special Mode's mechanics.",
+      "Character skills.",
+      "Managed version control (Fork): I had a key role in keeping design branches updated and eventually resolving merge conflicts.",
+      "Constantly supported game programmers in finding/resolving build errors and warnings, making sure the build functioned as intended.",
+      "​Deeply understood game build and supported other game designers.",
+      "Monitored overall game quality and helped on asset optimization (tris count, texture etc.)."
+     ]
+    },
+    {
+     "t": "gallery",
+     "items": [
+      {
+       "src": "images/kratelum-03.webp",
+       "cap": "After structuring the GDD, I provided useful formatting guidelines to other designers to keep everything in order.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-04.webp",
+       "cap": "Here is how I defined the Active Reload, a QTE reloading mechanic inspired by Gears of War, but even more so by Kill Knight. It doesn’t penalize the player if performed poorly, but grants a temporary higher fire rate  and increases the Ultimate Bar if executed correctly.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-05.webp",
+       "cap": "This system handles how Rapid Fire works after successfully completing a QTE Reload.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-06.webp",
+       "cap": "Since our game featured multiple timed power ups, this is how I structured them, along with custom functions created by the game programmers.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-07.webp",
+       "cap": "Every set amount of time, a weapon or power-up is dropped in the game.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-08.webp",
+       "cap": "The goal was to create a Special Mode by adding more unpredictability. ",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-09.webp",
+       "cap": "Here is how Traps in the Special Mode Arena gets destroyed and spawn in given target points. ",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-10.webp",
+       "cap": "An Ultimate ability was necessary for this game to make the player feel more powerful. In our case, the character transforms into a destructive Fire Tornado that kills enemies on contact.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-11.webp",
+       "cap": "Similarly to Power Ups system, this is the logic behind Ultimate activation and deactivation. ",
+       "vid": false
+      }
+     ]
+    },
+    {
+     "t": "text",
+     "h": "What I learned",
+     "body": "​This experience was crucial to my growth, teaching me to quickly adapt in a critical situation and turn a potential failure into a game we felt truly fulfilled by. Despite the tight deadlines, the team's efforts were well rewarded.\n\nWorking closely with game programmers was crucial to my professional growth, as it gave me an in-depth understanding of the project's structure.\nThis allowed me to identify what was solid and what wasn't, and helped me understand how to adjust the game design for the better.\n\nFinally I gained an overall understanding of Unreal Engine 5, discovering how fun it is to implement/prototype features by Blueprints. Creating “toys” for other game designers to work with was one of the most fun parts of the process and kept my creativity alive even in such a challenging situation."
+    },
+    {
+     "t": "gallery",
+     "items": [
+      {
+       "src": "images/kratelum-01.webp",
+       "cap": "Levels featured waves of enemies that constantly try to reach and attack the player.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-12.webp",
+       "cap": "In this special mode, the player encounters unique assets and features, such as the Infinite Dash, which can be combined with other power-ups to enhance the player's destructive abilities... like Dash Rage.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-13.webp",
+       "cap": "In the Special Mode Arena, Traps switch after a certain amount of time, adding unpredictability and replayability.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-14.webp",
+       "cap": "We opted for a diegetic Main Menu where the player can choose the level and see their best score displayed above the portal, which teleports them to the selected level.",
+       "vid": false
+      },
+      {
+       "src": "images/kratelum-15.webp",
+       "cap": "In the Main Menu, we included a shooting range to help the player get used to traps and other mechanics in a safe space.",
+       "vid": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "slaiju",
+   "title": "Slaiju Reborn",
+   "tagline": "An isometric casual puzzle game where you move the world, not the hero. Slide road tiles to guide the Slaiju safely through hazards.",
+   "chips": "Gameplay Designer · Gameplay UX · Team Manager · Unity",
+   "cover": {
+    "src": "images/slaiju-01.webp",
+    "vid": false
+   },
+   "meta": [
+    {
+     "k": "Role",
+     "v": "Gameplay Designer, Gameplay UX, Team Manager"
+    },
+    {
+     "k": "Team",
+     "v": "10 developers"
+    },
+    {
+     "k": "Duration",
+     "v": "3 months"
+    },
+    {
+     "k": "Goal",
+     "v": "Portfolio"
+    },
+    {
+     "k": "Engine",
+     "v": "Unity"
+    },
+    {
+     "k": "Platform",
+     "v": "PC"
+    }
+   ],
+   "links": [
+    {
+     "label": "Play on itch.io",
+     "url": "https://francescorizzoli.itch.io/slaiju-2-reborn"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "text",
+     "h": "The project",
+     "body": "The Slaiju never stops walking: you control the environment, sliding road tiles into place to keep it safe. 30 levels across 4 stages, with larger grids in the last two, an offline Level Editor, an online leaderboard and a 3D main menu.\n\nIt started as an academy game jam. We chose to keep improving it during the summer, the first time the whole team worked without supervisors, consultants or imposed deadlines."
+    },
+    {
+     "t": "video",
+     "url": "https://www.youtube.com/watch?v=i_9dunlTnjk",
+     "cap": "",
+     "src": "images/slaiju-02.webp",
+     "vid": false
+    },
+    {
+     "t": "list",
+     "h": "Gameplay & game UX",
+     "items": [
+      "Led the Game Design Documentation, the creation of game flow diagrams and beatcharts to guide level/puzzle designer.",
+      "Defined game logic and deeply understood the build structure.",
+      "In collaboration with Concept Artists, I applied minimalism and Gestalt principles to allow players to enjoy learning game mechanics without step-by-step tutorials.",
+      "In addition, I designed 5 levels."
+     ]
+    },
+    {
+     "t": "list",
+     "h": "Engine, version control & team",
+     "items": [
+      "Alongside a colleague, I structured and maintened all prefabs and built all game scenes, making sure that the game functioned correctly.",
+      "Optimized workflow, along with prefabs, by using Material Hierarchies, significantly speeding up work efficiency for Level Editor (and overall game).",
+      "Managed version control (Fork), keeping branches updated and resolving merge conflicts.",
+      "Monitored overall game quality and helped on asset optimization (tris count, texture etc.)."
+     ]
+    },
+    {
+     "t": "gallery",
+     "items": [
+      {
+       "src": "images/slaiju-03.webp",
+       "cap": "This is how tiles in our game were structured. It was highly effective and sped up the process.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-04.webp",
+       "cap": "Prefab structure was key during development and here is how I settled logics provided by game programmers and 3D aesthetics.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-05.webp",
+       "cap": "I defined game pace of each level, by setting which mechanic to introduce in Stages and levels.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-06.webp",
+       "cap": "There were a lot of assets to manage in scenes.\nHere’s how I built them and ensured everything worked smoothly.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-07.webp",
+       "cap": "Here is an example of tile logic. Each tile has the same name as in the game build to facilitate cross-referencing between design documents and the work in-engine.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-08.webp",
+       "cap": "Here is an example on how I studied tiles and shape, improving game readability.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-09.webp",
+       "cap": "Here is an example of a Material Hierarchy I used.\nI only had to tweak three Parent Materials, and the values propagated to the child materials.\nThis greatly reduced the risk of errors and sped up iteration.\n\nThe green, pink and orange materials followed the same structure.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-10.webp",
+       "cap": "In the tile materials, I selected wind noise, patterns and distortion, along with textures designed by the concept artists.\n\nThe wind effect, in particular, was a nice feature: I used it to help indicate to the player what was interactable and what wasn't.\n\nGrass, wind values, and other parameters were easy to tweak thanks to the hierarchy I had set up.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-11.webp",
+       "cap": "This is the first level we offered in the original Slaiju. ",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-12.webp",
+       "cap": "This is the same level layout of the original Slaiju. \n\nIt was really satisfying to see the huge improvements we made on readability compared to the game jam.",
+       "vid": false
+      }
+     ]
+    },
+    {
+     "t": "text",
+     "h": "What I learned",
+     "body": "Since it was my first time working independently, it was a challenging job, but the end result is something that the team and I are really proud of.\n\nThis project gave me a deeper understanding of Unity hierarchies and how powerful they are.\n\nFinally, I learned to stand up for myself when necessary: at first the game was taking a different direction from an artistic point of view, causing huge readability issues.\nAfter discussions the team acknowledged the problem and we made a fundamental change.\nThis pivotal change allowed me to closely follow the game's UX, to learn more about Gestalt and to study GDC talks about readability."
+    },
+    {
+     "t": "gallery",
+     "items": [
+      {
+       "src": "images/slaiju-13.webp",
+       "cap": "By using the level editor, the player can unleash their creativity.\n\nAdditionally, we implemented a blacklist of banned words to ensure players don’t use inappropriate language when naming levels.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-14.webp",
+       "cap": "Levels have been structured into 4 Stages, where aesthetic changes inspired by the seasons of the year. Here you can see pink tiles for Phase 3, Spring.",
+       "vid": false
+      },
+      {
+       "src": "images/slaiju-15.webp",
+       "cap": "Our 3D Main Menu, set in space.\n\nThe player needs to slide by holding the left mouse button, then click on the desired menu option.",
+       "vid": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
