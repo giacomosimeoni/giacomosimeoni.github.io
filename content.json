@@ -28,7 +28,7 @@
    "id": "glasshouse",
    "title": "Glasshouse",
    "tagline": "A turn-based C-RPG inspired by Disco Elysium. Investigate a murder inside a feudal-punk condominium on the eve of a world war.",
-   "chips": "Lead QA · Unity · Narrative RPG",
+   "chips": "Lead QA · QA Tools · Unity ",
    "cover": {
     "src": "images/glasshouse-01.webp",
     "vid": false
