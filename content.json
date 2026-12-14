@@ -2,10 +2,10 @@
  "site": {
   "name": "Giacomo Simeoni",
   "role": "Game Designer",
-  "bio": "I design gameplay systems, intuitive mechanics and cohesive experiences. I work across disciplines to make games more playable, expressive and fun.",
-  "location": "Based in Rome, Italy. Open to transfer.",
+  "bio": "I design gameplay systems and levels in Unity and Unreal Engine 5. I'm currently Lead QA Tester on Glasshouse, with a background leading cross-functional teams and teaching aspiring game designers.",
+  "location": "Based in Rome, Italy. Open to relocation.",
   "photo": {
-   "src": "images/site-01.webp",
+   "src": "images/foto-profilo.jpeg",
    "vid": false
   },
   "aboutTitle": "About me",
