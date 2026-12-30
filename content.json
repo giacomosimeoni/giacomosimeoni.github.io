@@ -478,7 +478,7 @@
    "tagline": "A chess-themed roguelike on a growing board. You move like a king, upgrade with moves of other chess pieces, and survive aggressive enemies one level at a time.",
    "chips": "Lead Game Designer · Gameplay Designer · Unity 6",
    "cover": {
-    "src": "",
+    "src": "images/chessrogue-cover.webp",
     "vid": false
    },
    "meta": [
