@@ -478,7 +478,7 @@
    "tagline": "A chess-themed roguelike on a growing board. You move like a king, upgrade with moves of other chess pieces, and survive aggressive enemies one level at a time.",
    "chips": "Lead Game Designer · Gameplay Designer · Unity 6",
    "cover": {
-    "src": "images/chessrogue_wip.png",
+    "src": "",
     "vid": false
    },
    "meta": [
@@ -529,57 +529,57 @@
      "t": "gallery",
      "items": [
       {
-       "src": "images/screenshot-2026-12-30-170548.png",
+       "src": "images/chessrogue-01.webp",
        "cap": "",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-170648.png",
+       "src": "images/chessrogue-02.webp",
        "cap": "GDD breakdown of the Player's Turn flow, detailing how our dual Action Point pools interact during combat.",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-170702.png",
+       "src": "images/chessrogue-03.webp",
        "cap": "Mapping out data structures in sheets was essential for aligning with programmers on what each Scriptable Object needed—allowing a single template to support countless abilities.",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-172528.png",
+       "src": "images/chessrogue-04.webp",
        "cap": "",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-170747.png",
+       "src": "images/chessrogue-05.webp",
        "cap": "",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-172614.png",
+       "src": "images/chessrogue-06.webp",
        "cap": "In-engine setup for one of my favorite perks, Warparound, mirroring the GDD data structure. Inspired by Pac-Man, it sparked some unexpectedly fun edge-case behaviors during playtests.",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-170807.png",
+       "src": "images/chessrogue-07.webp",
        "cap": "Documenting the drop and progression formulas—one of my favorite parts was building a single system that scales seamlessly across both standard and endless modes.",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-170817.png",
+       "src": "images/chessrogue-08.webp",
        "cap": "",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-170848.png",
+       "src": "images/chessrogue-09.webp",
        "cap": "A full mirror of all in-engine perk variables kept as a source-of-truth backup in case an engine update wiped our values—which actually ended up saving us.",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-170905.png",
+       "src": "images/chessrogue-10.webp",
        "cap": "",
        "vid": false
       },
       {
-       "src": "images/screenshot-2026-12-30-170957.png",
+       "src": "images/chessrogue-11.webp",
        "cap": "",
        "vid": false
       }
